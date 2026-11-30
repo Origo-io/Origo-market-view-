@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ORIGO MARKET VIEW — Explore Data. Understand Markets.</title>
+  <meta name="description" content="Platform edukasi dan visualisasi data ekonomi & keuangan. Bukan platform transaksi dan bukan saran investasi.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#view">Lewati ke konten</a>
+  <header class="top">
+    <div class="brand">
+      <strong>ORIGO MARKET VIEW</strong>
+      <span>Explore Data. Understand Markets.</span>
+    </div>
+    <nav id="nav" aria-label="Modul utama">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/charts" data-route="charts">Charts</a>
+      <a href="#/assets" data-route="assets">Asset Explorer</a>
+      <a href="#/learning" data-route="learning">Learning Center</a>
+    </nav>
+  </header>
+
+  <div class="notice" role="note">
+    Data awal adalah <b>sampel/edukasi</b> dan perlu diverifikasi per sumber sebelum dipakai untuk riset. Situs ini hanya untuk edukasi dan visualisasi: bukan platform transaksi, bukan saran beli/jual, bukan perdagangan leverage.
+  </div>
+
+  <section id="data-status" class="status" aria-live="polite">Memuat data…</section>
+
+  <main id="view" tabindex="-1"></main>
+
+  <footer class="foot">
+    <p>ORIGO MARKET VIEW (modul intelijen kerja: ATLAS — Financial &amp; Economic Data Intelligence). Nama “ATLAS” masih perlu pengecekan merek dagang, domain, dan media sosial sebelum rilis publik.</p>
+    <p>Disclaimer edukasi: konten tidak merupakan nasihat keuangan, ajakan, atau rekomendasi untuk membeli atau menjual aset apa pun. Kinerja masa lalu tidak menjamin hasil di masa depan.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
